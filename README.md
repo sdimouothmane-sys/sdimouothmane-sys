@@ -118,11 +118,17 @@ A school management application developed with Python and OOP concepts.
 
 ---
 
-## 🐍 GitHub Contribution Snake
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/sdimouothmane-sys/sdimouothmane-sys/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
-</p>
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/abouarchedev/abouarchedev/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake animation" width="100%" />
+
+</div>
+
+---
+
 ## 🌐 Connect With Me
 
 <div align="center">
